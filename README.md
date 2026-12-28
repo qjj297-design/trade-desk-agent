@@ -16,3 +16,7 @@ Trade Desk Agent is an AI agent for trade desk workflows, built for the Fly.io H
 - GitHub
 
 Submitted for Fly Hackmas: https://fly.io/hackmas
+
+## Live demo
+- https://trade-desk-agent-calqn.sprites.app
+- Code: agent.py (quote engine), app.py (demo server)
